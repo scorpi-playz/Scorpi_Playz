@@ -65,6 +65,18 @@ const accounts = [
     reviewLink: "https://www.tiktok.com/@scorpi_playz",
     previewType: null,
     previews: []
+  },
+  {
+    name: "Twitch",
+    image: "assets/twitch.png",
+    speed: 4,
+    jump: 4,
+    attack: 5,
+    description: "Live gameplay, direct chat interaction, and stream sessions built around the community.",
+    playLink: "https://www.twitch.tv/scorpiplayz",
+    reviewLink: "https://www.twitch.tv/scorpiplayz",
+    previewType: null,
+    previews: []
   }
 ];
 
